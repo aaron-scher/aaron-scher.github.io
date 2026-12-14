@@ -34,3 +34,7 @@ A place for my future self to quickly get back up to speed (and hopefully be use
 ## Courses
 
 - [ENGR-111, Introduction to Engineering](https://aaron-scher.github.io/engr111/)
+
+## Music Projects
+
+- [Brett Box: a homemade drum machine](https://aaron-scher.github.io/music/brett-box.html)

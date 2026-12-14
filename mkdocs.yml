@@ -94,6 +94,8 @@ nav:
     - "Lab 5: DTMF Tone Sequence Detector": dsp/dsp-lab5-dtmf-detector.md
   - Courses:
     - "ENGR-111, Introduction to Engineering": https://aaron-scher.github.io/engr111/
+  - Music Projects:
+    - "Brett Box: a homemade drum machine": https://aaron-scher.github.io/music/brett-box.html
 
 extra:
   generator: false
