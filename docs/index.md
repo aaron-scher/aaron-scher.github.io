@@ -14,6 +14,10 @@ A place for my future self to quickly get back up to speed (and hopefully be use
 - [Electrons in Metals: From Bloch Waves to Wave Packets](quantum-mechanics/electrons-in-metals.md)
 - [Phonons: What They Are and How They Hit Electrons](quantum-mechanics/phonons.md)
 
+## Microwave Engineering & Antennas
+
+- [Why Isn't Your Circuit an Antenna?](https://aaron-scher.github.io/circuit-antenna/)
+
 ## Electronics & Energy
 
 - [Voltaic Cells: How Batteries Work](batteries/voltaic-cell-tutorial.md)

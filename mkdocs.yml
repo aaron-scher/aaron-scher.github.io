@@ -74,6 +74,7 @@ nav:
     - "Electrons in Metals: From Bloch Waves to Wave Packets": quantum-mechanics/electrons-in-metals.md
     - "Phonons: What They Are and How They Hit Electrons": quantum-mechanics/phonons.md
   - Microwave Engineering:
+    - "Why Isn't Your Circuit an Antenna?": https://aaron-scher.github.io/circuit-antenna/
     - "Positive Coupling, Negative Coupling, and All That": microwave-engineering/positive-negative-coupling.md
     - Resonant Coupling Networks: microwave-engineering/resonant-coupling-networks.md
   - Electronics & Energy:
