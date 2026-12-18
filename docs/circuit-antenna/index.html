@@ -17,6 +17,7 @@ footer{border-top:1px solid var(--rule);margin-top:2.5rem;padding-top:1.25rem}fo
 <nav><a href="../">Aaron's Notes</a></nav>
 <header><h1>Why Isn't Your Circuit an Antenna?</h1>
 <p class="by">By Aaron Scher</p>
+<div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/zURoH3ENpEQ" title="Why Isn&#x27;t Your Circuit an Antenna?" allowfullscreen loading="lazy"></iframe></div>
 <p class="note">The animations have no sound and play as you scroll. Click one to pause it.</p></header>
 <section><h2>Circuit or antenna?</h2>
 <video src="clips/1_1a.mp4" poster="clips/1_1a.jpg" width="1280" height="720" muted loop playsinline preload="none" tabindex="0" aria-label="A folded loop of wire opens into a square, and the radiated power climbs to about 100 times as much"></video>
@@ -76,7 +77,7 @@ footer{border-top:1px solid var(--rule);margin-top:2.5rem;padding-top:1.25rem}fo
 <video src="clips/E2a.mp4" poster="clips/E2a.jpg" width="1280" height="720" muted loop playsinline preload="none" tabindex="0" aria-label="A metal box around a loop: the current in the metal sends out a wave that cancels the loop&#x27;s wave outside the box"></video>
 <p>Now, say your circuit still radiates too much. You can put it in a metal box. That's a shield, also called a Faraday cage. Here's how it works. The wave pushes the charge in the metal back and forth. That's a current, so the metal sends out a wave of its own. Just outside the box, the two waves cancel. So it's the same idea again. Just watch out for holes and seams. The longer they are, compared to a wavelength, the more radiation gets out.</p>
 <p>But all of this leaves one question. The radiation carries energy away, and that energy has to come from the source. So the radiation should show up when you analyze the circuit. But in ordinary circuit theory, it never does. Why not? And how do you put it back? That's for the next video.</p></section>
-<footer><p>Based on Ramo, Whinnery and Van Duzer, <cite>Fields and Waves in Communication Electronics</cite>, 3rd ed. (Wiley, 1994), sections 4.10 to 4.12. The text and the figures are my own.</p>
+<footer><p>Partly inspired by Ramo, Whinnery and Van Duzer, <cite>Fields and Waves in Communication Electronics</cite>, 3rd ed. (Wiley, 1994). The text and the figures are my own.</p>
 <p>What's simplified: the example is 40 cm of wire at 100 MHz, with the same current all the way around the loop. The wave pictures leave out the near field.</p></footer>
 </main><script>
 const vids=[...document.querySelectorAll("video")],still=matchMedia("(prefers-reduced-motion:reduce)").matches,go=v=>v.play().catch(()=>{});
