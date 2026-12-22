@@ -75,6 +75,7 @@ nav:
     - "Phonons: What They Are and How They Hit Electrons": quantum-mechanics/phonons.md
   - Microwave Engineering:
     - "Why Isn't Your Circuit an Antenna?": https://aaron-scher.github.io/circuit-antenna/
+    - "Why Does Circuit Theory Miss Radiation?": https://aaron-scher.github.io/circuit-theory-radiation/
     - "Positive Coupling, Negative Coupling, and All That": microwave-engineering/positive-negative-coupling.md
     - Resonant Coupling Networks: microwave-engineering/resonant-coupling-networks.md
   - Electronics & Energy:

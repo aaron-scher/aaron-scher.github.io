@@ -17,6 +17,7 @@ A place for my future self to quickly get back up to speed (and hopefully be use
 ## Microwave Engineering & Antennas
 
 - [Why Isn't Your Circuit an Antenna?](https://aaron-scher.github.io/circuit-antenna/)
+- [Why Does Circuit Theory Miss Radiation?](https://aaron-scher.github.io/circuit-theory-radiation/)
 
 ## Electronics & Energy
 
